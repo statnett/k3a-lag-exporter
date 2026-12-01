@@ -1,4 +1,4 @@
-FROM maven:3-eclipse-temurin-25@sha256:4ed0327629de542aefd6ea9fd5da0c52e80143bf8405e5dc32ac2bde55d70d88 AS builder
+FROM maven:3-eclipse-temurin-25@sha256:d3808e0bf1cb640e6f7aa878fdb13c22dcb25b3ee147a5dca953e5603a6e6242 AS builder
 WORKDIR /workspace
 COPY pom.xml pom.xml
 # Tests are run outside docker-build
