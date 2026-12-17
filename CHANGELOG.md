@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.4.88](https://github.com/statnett/k3a-lag-exporter/compare/v0.4.87...v0.4.88) (2026-12-17)
+
+
+### Bug Fixes
+
+* **deps:** update dependency com.fasterxml.jackson:jackson-bom to v2.23.1 ([#681](https://github.com/statnett/k3a-lag-exporter/issues/681)) ([a5d2163](https://github.com/statnett/k3a-lag-exporter/commit/a5d2163dc3016884b44d72c1a928595b26f6e08e))
+
 ## [0.4.87](https://github.com/statnett/k3a-lag-exporter/compare/v0.4.86...v0.4.87) (2026-11-23)
 
 
