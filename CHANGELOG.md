@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.4.89](https://github.com/statnett/k3a-lag-exporter/compare/v0.4.88...v0.4.89) (2026-12-20)
+
+
+### Bug Fixes
+
+* **deps:** update dependency ch.qos.logback:logback-classic to v1.6.10 ([#685](https://github.com/statnett/k3a-lag-exporter/issues/685)) ([73aff65](https://github.com/statnett/k3a-lag-exporter/commit/73aff652936d078b91120ad0f61f234c0c6903d2))
+
 ## [0.4.88](https://github.com/statnett/k3a-lag-exporter/compare/v0.4.87...v0.4.88) (2026-12-17)
 
 
